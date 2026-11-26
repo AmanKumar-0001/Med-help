@@ -321,13 +321,13 @@ All seeded doctors share the default development password: `doctor123`
 
 | Doctor Name | Speciality | Doctor Email | Default Password |
 | :--- | :--- | :--- | :--- |
-| **Dr. Sandeep Budhiraja** | General physician | `sandeep.budhiraja@example.com` | `doctor123` |
-| **Dr. Monica Mahajan** | General physician | `monica.mahajan@example.com` | `doctor123` |
-| **Dr. Alka Kriplani** | Gynecologist | `alka.kriplani@example.com` | `doctor123` |
-| **Dr. Rashmi Shetty** | Dermatologist | `rashmi.shetty@example.com` | `doctor123` |
-| **Dr. Anupam Sibal** | Pediatricians | `anupam.sibal@example.com` | `doctor123` |
-| **Dr. Kameshwar Prasad** | Neurologist | `kameshwar.prasad@example.com` | `doctor123` |
-| **Dr. Randhir Sud** | Gastroenterologist | `randhir.sud@example.com` | `doctor123` |
+| **Dr. Sandeep Budhiraja** | General physician | `sandeep.budhiraja@medhelpdemo.com` | `doctor123` |
+| **Dr. Monica Mahajan** | General physician | `monica.mahajan@medhelpdemo.com` | `doctor123` |
+| **Dr. Alka Kriplani** | Gynecologist | `alka.kriplani@medhelpdemo.com` | `doctor123` |
+| **Dr. Rashmi Shetty** | Dermatologist | `rashmi.shetty@medhelpdemo.com` | `doctor123` |
+| **Dr. Anupam Sibal** | Pediatricians | `anupam.sibal@medhelpdemo.com` | `doctor123` |
+| **Dr. Kameshwar Prasad** | Neurologist | `kameshwar.prasad@medhelpdemo.com` | `doctor123` |
+| **Dr. Randhir Sud** | Gastroenterologist | `randhir.sud@medhelpdemo.com` | `doctor123` |
 
 ---
 
