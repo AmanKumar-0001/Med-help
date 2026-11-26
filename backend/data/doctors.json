@@ -1,0 +1,302 @@
+[
+  {
+    "name": "Dr. Sandeep Budhiraja",
+    "email": "sandeep.budhiraja@medhelpdemo.com",
+    "speciality": "General physician",
+    "degree": "MBBS, MD",
+    "image": "sandeep-budhiraja.jpg",
+    "fees": 800,
+    "about": "Dr. Sandeep Budhiraja holds MBBS and MD degrees, specializing in General Medicine and adult primary care.",
+    "sourceUrl": "https://www.maxhealthcare.in/doctor/dr-sandeep-budhiraja",
+    "address": {
+      "clinicName": "Max Super Speciality Hospital",
+      "line1": "1, 2 Press Enclave Road",
+      "area": "Saket",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110017",
+      "fullAddress": "Max Super Speciality Hospital, 1, 2 Press Enclave Road, Saket, New Delhi, Delhi - 110017",
+      "mapQuery": "Max Super Speciality Hospital Saket New Delhi 110017"
+    }
+  },
+  {
+    "name": "Dr. Monica Mahajan",
+    "email": "monica.mahajan@medhelpdemo.com",
+    "speciality": "General physician",
+    "degree": "MBBS, DNB",
+    "image": "monica-mahajan.jpg",
+    "fees": 750,
+    "about": "Dr. Monica Mahajan holds MBBS and DNB degrees, specializing in General Medicine, preventive wellness, and infectious disease management.",
+    "sourceUrl": "https://www.maxhealthcare.in/doctor/dr-monica-mahajan",
+    "address": {
+      "clinicName": "Max Super Speciality Hospital",
+      "line1": "1 & 2, Press Enclave Road",
+      "area": "Saket Institutional Area",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110017",
+      "fullAddress": "Max Super Speciality Hospital, 1 & 2, Press Enclave Road, Saket Institutional Area, New Delhi, Delhi - 110017",
+      "mapQuery": "Max Super Speciality Hospital Saket Institutional Area New Delhi 110017"
+    }
+  },
+  {
+    "name": "Dr. Sushila Kataria",
+    "email": "sushila.kataria@medhelpdemo.com",
+    "speciality": "General physician",
+    "degree": "MBBS, MD",
+    "image": "sushila-kataria.jpg",
+    "fees": 900,
+    "about": "Dr. Sushila Kataria holds MBBS and MD degrees, specializing in General Medicine and complex multi-system disorders.",
+    "sourceUrl": "https://www.medanta.org/doctors/dr-sushila-kataria",
+    "address": {
+      "clinicName": "Medanta - The Medicity",
+      "line1": "CH Baktawar Singh Road",
+      "area": "Sector 38",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "pincode": "122001",
+      "fullAddress": "Medanta - The Medicity, CH Baktawar Singh Road, Sector 38, Gurugram, Haryana - 122001",
+      "mapQuery": "Medanta The Medicity Sector 38 Gurugram 122001"
+    }
+  },
+  {
+    "name": "Dr. Alka Kriplani",
+    "email": "alka.kriplani@medhelpdemo.com",
+    "speciality": "Gynecologist",
+    "degree": "MBBS, MD",
+    "image": "alka-kriplani.jpg",
+    "fees": 1200,
+    "about": "Dr. Alka Kriplani holds MBBS and MD degrees, specializing in Obstetrics and Gynecology, reproductive endocrinology, and minimally invasive surgery.",
+    "sourceUrl": "https://www.parashospitals.com/doctors/dr-alka-kriplani",
+    "address": {
+      "clinicName": "Paras Hospital",
+      "line1": "C-1, Sushant Lok Phase-I",
+      "area": "Sector 43",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "pincode": "122002",
+      "fullAddress": "Paras Hospital, C-1, Sushant Lok Phase-I, Sector 43, Gurugram, Haryana - 122002",
+      "mapQuery": "Paras Hospital Sector 43 Gurugram 122002"
+    }
+  },
+  {
+    "name": "Dr. Anuradha Kapur",
+    "email": "anuradha.kapur@medhelpdemo.com",
+    "speciality": "Gynecologist",
+    "degree": "MBBS, MD",
+    "image": "anuradha-kapur.jpg",
+    "fees": 1000,
+    "about": "Dr. Anuradha Kapur holds MBBS and MD degrees, specializing in Obstetrics and Gynecology and high-risk pregnancy care.",
+    "sourceUrl": "https://www.maxhealthcare.in/doctor/dr-anuradha-kapur",
+    "address": {
+      "clinicName": "Max Smart Super Speciality Hospital",
+      "line1": "Press Enclave Road",
+      "area": "Saket",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110017",
+      "fullAddress": "Max Smart Super Speciality Hospital, Press Enclave Road, Saket, New Delhi, Delhi - 110017",
+      "mapQuery": "Max Smart Super Speciality Hospital Saket New Delhi 110017"
+    }
+  },
+  {
+    "name": "Dr. Duru Shah",
+    "email": "duru.shah@medhelpdemo.com",
+    "speciality": "Gynecologist",
+    "degree": "MBBS, MD",
+    "image": "duru-shah.jpg",
+    "fees": 1500,
+    "about": "Dr. Duru Shah holds MBBS and MD degrees, specializing in Gynecology, reproductive endocrinology, and women's health.",
+    "sourceUrl": "https://www.gynaecworld.com/",
+    "address": {
+      "clinicName": "Gynaecworld",
+      "line1": "1st Floor, Kwality House, Kemps Corner",
+      "area": "Malabar Hill",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": "400026",
+      "fullAddress": "Gynaecworld, 1st Floor, Kwality House, Kemps Corner, Malabar Hill, Mumbai, Maharashtra - 400026",
+      "mapQuery": "Gynaecworld Malabar Hill Mumbai 400026"
+    }
+  },
+  {
+    "name": "Dr. Rashmi Shetty",
+    "email": "rashmi.shetty@medhelpdemo.com",
+    "speciality": "Dermatologist",
+    "degree": "MBBS, DDV",
+    "image": "rashmi-shetty.jpg",
+    "fees": 1100,
+    "about": "Dr. Rashmi Shetty holds MBBS and DDV degrees, specializing in Dermatology, facial aesthetics, and clinical skin health.",
+    "sourceUrl": "https://www.drrashmishetty.com/",
+    "address": {
+      "clinicName": "Ra Aesthetics & Dermatology",
+      "line1": "301/405, Le Magasine, SV Road",
+      "area": "Santacruz West",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": "400054",
+      "fullAddress": "Ra Aesthetics & Dermatology, 301/405, Le Magasine, SV Road, Santacruz West, Mumbai, Maharashtra - 400054",
+      "mapQuery": "Ra Aesthetics Dermatology Santacruz West Mumbai 400054"
+    }
+  },
+  {
+    "name": "Dr. Jaishree Sharad",
+    "email": "jaishree.sharad@medhelpdemo.com",
+    "speciality": "Dermatologist",
+    "degree": "MBBS, DVD",
+    "image": "jaishree-sharad.jpg",
+    "fees": 1200,
+    "about": "Dr. Jaishree Sharad holds MBBS and DVD degrees, specializing in Dermatology, cosmetic dermatology, and anti-aging care.",
+    "sourceUrl": "https://www.jaishreesharad.com/",
+    "address": {
+      "clinicName": "Skinfiniti Aesthetic Skin & Laser Clinic",
+      "line1": "601-604, Prabhat Chambers, Plot No. 92, SV Road",
+      "area": "Khar West",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": "400052",
+      "fullAddress": "Skinfiniti Aesthetic Skin & Laser Clinic, 601-604, Prabhat Chambers, Plot No. 92, SV Road, Khar West, Mumbai, Maharashtra - 400052",
+      "mapQuery": "Skinfiniti Aesthetic Skin Laser Clinic Khar West Mumbai 400052"
+    }
+  },
+  {
+    "name": "Dr. Anupam Sibal",
+    "email": "anupam.sibal@medhelpdemo.com",
+    "speciality": "Pediatricians",
+    "degree": "MBBS, MD",
+    "image": "anupam-sibal.jpg",
+    "fees": 1300,
+    "about": "Dr. Anupam Sibal holds MBBS and MD degrees, specializing in Pediatrics and pediatric hepatology.",
+    "sourceUrl": "https://www.apollohospitals.com/delhi/dr-anupam-sibal/",
+    "address": {
+      "clinicName": "Indraprastha Apollo Hospitals",
+      "line1": "Mathura Road, Sarita Vihar",
+      "area": "Sarita Vihar",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110076",
+      "fullAddress": "Indraprastha Apollo Hospitals, Mathura Road, Sarita Vihar, Sarita Vihar, New Delhi, Delhi - 110076",
+      "mapQuery": "Indraprastha Apollo Hospitals Sarita Vihar New Delhi 110076"
+    }
+  },
+  {
+    "name": "Dr. Krishan Chugh",
+    "email": "krishan.chugh@medhelpdemo.com",
+    "speciality": "Pediatricians",
+    "degree": "MBBS, MD",
+    "image": "krishan-chugh.jpg",
+    "fees": 1100,
+    "about": "Dr. Krishan Chugh holds MBBS and MD degrees, specializing in Pediatrics, pediatric pulmonology, and child critical care.",
+    "sourceUrl": "https://www.fortishealthcare.com/doctors/dr-krishan-chugh-843",
+    "address": {
+      "clinicName": "Fortis Memorial Research Institute",
+      "line1": "Sector 44, Opposite HUDA City Centre Metro Station",
+      "area": "Sector 44",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "pincode": "122002",
+      "fullAddress": "Fortis Memorial Research Institute, Sector 44, Opposite HUDA City Centre Metro Station, Sector 44, Gurugram, Haryana - 122002",
+      "mapQuery": "Fortis Memorial Research Institute Sector 44 Gurugram 122002"
+    }
+  },
+  {
+    "name": "Dr. Veena Kalra",
+    "email": "veena.kalra@medhelpdemo.com",
+    "speciality": "Pediatricians",
+    "degree": "MBBS, MD",
+    "image": "veena-kalra.jpg",
+    "fees": 1400,
+    "about": "Dr. Veena Kalra holds MBBS and MD degrees, specializing in Pediatrics and child developmental care.",
+    "sourceUrl": "https://www.apollohospitals.com/delhi/dr-veena-kalra/",
+    "address": {
+      "clinicName": "Indraprastha Apollo Hospitals",
+      "line1": "Mathura Road, Sarita Vihar",
+      "area": "Sarita Vihar",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110076",
+      "fullAddress": "Indraprastha Apollo Hospitals, Mathura Road, Sarita Vihar, Sarita Vihar, New Delhi, Delhi - 110076",
+      "mapQuery": "Indraprastha Apollo Hospitals Sarita Vihar New Delhi 110076"
+    }
+  },
+  {
+    "name": "Dr. Kameshwar Prasad",
+    "email": "kameshwar.prasad@medhelpdemo.com",
+    "speciality": "Neurologist",
+    "degree": "MBBS, MD, DM",
+    "image": "kameshwar-prasad.jpg",
+    "fees": 1500,
+    "about": "Dr. Kameshwar Prasad holds MBBS, MD, and DM degrees, specializing in Clinical Neurology and cerebrovascular care.",
+    "sourceUrl": "https://www.fortishealthcare.com/doctors/dr-kameshwar-prasad-864",
+    "address": {
+      "clinicName": "Fortis Hospital",
+      "line1": "Aruna Asaf Ali Marg, Pocket 1, Sector B",
+      "area": "Vasant Kunj",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110070",
+      "fullAddress": "Fortis Hospital, Aruna Asaf Ali Marg, Pocket 1, Sector B, Vasant Kunj, New Delhi, Delhi - 110070",
+      "mapQuery": "Fortis Hospital Vasant Kunj New Delhi 110070"
+    }
+  },
+  {
+    "name": "Dr. Manjari Tripathi",
+    "email": "manjari.tripathi@medhelpdemo.com",
+    "speciality": "Neurologist",
+    "degree": "MBBS, MD, DM",
+    "image": "manjari-tripathi.jpg",
+    "fees": 1400,
+    "about": "Dr. Manjari Tripathi holds MBBS, MD, and DM degrees, specializing in Neurology, epilepsy management, and cognitive disorders.",
+    "sourceUrl": "https://www.profmanjaritripathi.com/",
+    "address": {
+      "clinicName": "Neurosciences Centre, AIIMS",
+      "line1": "Room No. 705, Ansari Nagar West",
+      "area": "Ansari Nagar",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110029",
+      "fullAddress": "Neurosciences Centre, AIIMS, Room No. 705, Ansari Nagar West, Ansari Nagar, New Delhi, Delhi - 110029",
+      "mapQuery": "Neurosciences Centre AIIMS Ansari Nagar New Delhi 110029"
+    }
+  },
+  {
+    "name": "Dr. Randhir Sud",
+    "email": "randhir.sud@medhelpdemo.com",
+    "speciality": "Gastroenterologist",
+    "degree": "MBBS, MD, DM",
+    "image": "randhir-sud.jpg",
+    "fees": 1600,
+    "about": "Dr. Randhir Sud holds MBBS, MD, and DM degrees, specializing in Gastroenterology, digestive health, and therapeutic endoscopy.",
+    "sourceUrl": "https://www.medanta.org/doctors/dr-randhir-sud",
+    "address": {
+      "clinicName": "Medanta - The Medicity",
+      "line1": "CH Baktawar Singh Road",
+      "area": "Sector 38",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "pincode": "122001",
+      "fullAddress": "Medanta - The Medicity, CH Baktawar Singh Road, Sector 38, Gurugram, Haryana - 122001",
+      "mapQuery": "Medanta The Medicity Sector 38 Gurugram 122001"
+    }
+  },
+  {
+    "name": "Dr. Ajay Kumar",
+    "email": "ajay.kumar@medhelpdemo.com",
+    "speciality": "Gastroenterologist",
+    "degree": "MBBS, MD, DM",
+    "image": "ajay-kumar.jpg",
+    "fees": 1400,
+    "about": "Dr. Ajay Kumar holds MBBS, MD, and DM degrees, specializing in Gastroenterology, hepatobiliary disorders, and digestive health.",
+    "sourceUrl": "https://www.maxhealthcare.in/doctor/dr-ajay-kumar",
+    "address": {
+      "clinicName": "BLK-Max Super Speciality Hospital",
+      "line1": "5, Pusa Road, Rajendra Place",
+      "area": "Rajendra Place",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110005",
+      "fullAddress": "BLK-Max Super Speciality Hospital, 5, Pusa Road, Rajendra Place, Rajendra Place, New Delhi, Delhi - 110005",
+      "mapQuery": "BLK Max Super Speciality Hospital Rajendra Place New Delhi 110005"
+    }
+  }
+]
